@@ -71,3 +71,9 @@ body{
     
 
 }
+@media (max-width: 480px) {
+    .containers {
+        max-width: 100%;
+        padding: 10px;
+    }
+}
