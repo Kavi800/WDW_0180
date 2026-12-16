@@ -31,11 +31,11 @@ body{
     margin: 0 auto;
     width: 100%;
     color: #fff;
-    background-color: #d89607;
+    background-color: #037012;
 } 
 .product-card{
 
-    border: 1px solid #ccc;
+    border: 1px solid #2b7603;
     border-radius: 5px;
     overflow: hidden;
     margin-bottom: 20px;
@@ -56,18 +56,19 @@ body{
     padding: 10px;
     font-size: 20px;
     font-weight: bold;
-    background-color: #c65f0b;
+    background-color: #f6f9f6;
 }
 .add-cart{
 
     display: block;
     
     padding: 10px;
-    background-color: #0f6703;
+    background-color: #488fdb;
     color: #fff;
     text-align: center;
     text-decoration: none;
     font-weight: bold;
+    size: 16px;
     
 
 }
